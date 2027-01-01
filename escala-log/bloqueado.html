@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso Restrito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@200;500&family=Roboto+Flex:opsz,wght@8..144,400&family=JetBrains+Mono:wght@500&display=swap">
+  <style>
+    /* Alurete (design system da Alura), tema escuro */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #131416;
+      color: #f4f5f6;
+      font-family: "Roboto Flex", system-ui, sans-serif;
+      color-scheme: dark;
+    }
+    main {
+      width: 100%;
+      max-width: 440px;
+      padding: 40px 32px;
+      border-radius: 4px;
+      background: #1b1c1e;
+      box-shadow: 0 1px 2px rgba(48, 50, 55, .06);
+      text-align: center;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 4px;
+      background: #052fd3;
+      color: #ecf2fd;
+    }
+    .logo svg { height: 32px; }
+    .tag {
+      color: #5f8bec;
+      font: 500 11px "JetBrains Mono", ui-monospace, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 12px 0 16px;
+      font: 200 32px/1.15 "Encode Sans", system-ui, sans-serif;
+    }
+    p {
+      margin: 0;
+      color: #b1b2b9;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo">
+      <svg viewBox="0 0 25.7433 31.9994" role="img" aria-label="Alura">
+        <path fill="currentColor" d="M21.7389 31.9994L15.4031 5.65589C15.203 4.85617 14.9412 4.34233 14.6066 4.08541C14.2683 3.82487 13.7046 3.69822 12.8717 3.69822C12.0388 3.69822 11.475 3.82487 11.1368 4.08541C10.8022 4.34595 10.5403 4.85979 10.3403 5.65589L4.00808 31.9994H0L6.55768 4.71867C6.91775 3.31103 7.68881 2.15669 8.84541 1.29908C10.0056 0.437852 11.3586 0 12.8717 0C14.3847 0 15.7377 0.437852 16.8979 1.29908C18.0545 2.16031 18.822 3.31103 19.1857 4.7259L25.7433 31.9994H21.7353H21.7389Z"/>
+      </svg>
+    </div>
+    <span class="tag">Acesso restrito</span>
+    <h1>Conteúdo exclusivo para alunos</h1>
+    <p>Este conteúdo só pode ser acessado diretamente através da plataforma de ensino Alura.</p>
+  </main>
+</body>
+</html>
+
